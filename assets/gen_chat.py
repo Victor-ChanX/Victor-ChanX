@@ -28,6 +28,9 @@ CONVO = [
     ("them", ["any open source?"]),
     ("me",   ["sogna-virtual-list ⚡ a React virtual list that keeps",
               "the scroll steady while messages stream in"]),
+    ("them", ["what's new lately?"]),
+    ("me",   ["client software at Oriarbor 🌳, an AI novel studio 📖",
+              "and a zombie game 🧟"]),
     ("them", ["ok… you really like chat apps 😂"]),
     ("me",   ["guilty. even this README is a chat 😎"]),
 ]
@@ -107,7 +110,7 @@ def build(theme: str) -> str:
     """
 
     out = []
-    out.append(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Chat: Hi, I am Victor, a full-stack developer in the UK building AI-powered products and real-time communication tools.">')
+    out.append(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Chat: Hi, I am Victor, a full-stack developer in the UK building AI-powered products and real-time communication tools, shipping client software at Oriarbor, and making a zombie game.">')
     out.append(f"<style>{css}</style>")
     # window
     out.append(f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="16" fill="{t["win"]}" stroke="{t["border"]}"/>')
